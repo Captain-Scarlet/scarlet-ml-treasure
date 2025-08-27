@@ -1,0 +1,4 @@
+# Scarlet ML Treasure requirements
+scikit-learn
+pandas
+matplotlib
